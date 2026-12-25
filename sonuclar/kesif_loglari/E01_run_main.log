@@ -1,0 +1,26 @@
+A_density_placement_B20_cap1.0_beta1.0 ok 4
+A_mclp_milp_B20_cap1.0_beta1.0 ok 5
+A_v1_milp_B20_cap1.0_beta1.0 ok 13
+A_behaviour_greedy_B20_cap1.0_beta1.0 ok 16
+A_max1_behaviour_greedy_B20_cap1.0_beta1.0 ok 28
+A_density_placement_B40_cap1.0_beta1.0 ok 28
+A_mclp_milp_B40_cap1.0_beta1.0 ok 31
+A_v1_milp_B40_cap1.0_beta1.0 ok 238
+A_behaviour_greedy_B40_cap1.0_beta1.0 ok 238
+A_max1_behaviour_greedy_B40_cap1.0_beta1.0 ok 238
+A_density_placement_B80_cap1.0_beta1.0 ok 238
+A_mclp_milp_B80_cap1.0_beta1.0 ok 238
+A_v1_milp_B80_cap1.0_beta1.0 ok 384
+A_behaviour_greedy_B80_cap1.0_beta1.0 ok 384
+A_max1_behaviour_greedy_B80_cap1.0_beta1.0 ok 384
+B_behaviour_greedy_B40_cap0.25_beta1.0 ok 384
+B_behaviour_greedy_B40_cap0.5_beta1.0 ok 384
+B_behaviour_greedy_B40_cap1.5_beta1.0 ok 384
+B_behaviour_greedy_B40_cap2.0_beta1.0 ok 384
+C_behaviour_greedy_B40_cap0.5_beta0.5 ok 384
+C_behaviour_greedy_B40_cap0.5_beta2.0 ok 395
+C_behaviour_greedy_B40_cap1.0_beta0.5 ok 396
+C_behaviour_greedy_B40_cap1.0_beta2.0 ok 406
+C_behaviour_greedy_B40_cap2.0_beta0.5 ok 409
+C_behaviour_greedy_B40_cap2.0_beta2.0 ok 441
+done 441.4190294742584
