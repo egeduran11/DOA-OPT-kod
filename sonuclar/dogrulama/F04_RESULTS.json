@@ -1,0 +1,2269 @@
+{
+ "scen": {
+  "n_scenarios": 64,
+  "H4": {
+   "native": {
+    "mean_gain_pct": 3.7296,
+    "ci95": [
+     3.4741,
+     3.9671
+    ],
+    "wins": 64,
+    "ties": 0,
+    "losses": 0,
+    "wilcoxon_p": 3.1456226624015938e-12,
+    "G5_vs_G1_mean_pct": 4.1171
+   },
+   "mnl": {
+    "mean_gain_pct": 3.7856,
+    "ci95": [
+     3.7677,
+     3.8131
+    ],
+    "wins": 64,
+    "ties": 0,
+    "losses": 0,
+    "wilcoxon_p": 2.4100036557441576e-12,
+    "G5_vs_G1_mean_pct": 3.8396
+   },
+   "decay": {
+    "mean_gain_pct": 3.7128,
+    "ci95": [
+     3.3684,
+     4.0292
+    ],
+    "wins": 64,
+    "ties": 0,
+    "losses": 0,
+    "wilcoxon_p": 3.2581867593677235e-12,
+    "G5_vs_G1_mean_pct": 4.3238
+   },
+   "ca_mnl": {
+    "mean_gain_pct": 3.765,
+    "ci95": [
+     3.7227,
+     3.7891
+    ],
+    "wins": 64,
+    "ties": 0,
+    "losses": 0,
+    "wilcoxon_p": 3.5254980732707397e-12,
+    "G5_vs_G1_mean_pct": 3.8007
+   },
+   "logistic": {
+    "mean_gain_pct": 8.8277,
+    "ci95": [
+     7.6982,
+     9.9962
+    ],
+    "wins": 64,
+    "ties": 0,
+    "losses": 0,
+    "wilcoxon_p": 3.520154042420597e-12,
+    "G5_vs_G1_mean_pct": 12.8604
+   },
+   "decision": "SUPPORTED",
+   "rule": "SUPPORTED if lower 95% bound > 0 in mnl and in >= 1 unseen model (ca_mnl, logistic)"
+  },
+  "H5": {
+   "native": {
+    "cv_nominal": 0.21794,
+    "cv_saa": 0.17278,
+    "ratio": 1.2614,
+    "ci95": [
+     1.1763,
+     1.4787
+    ],
+    "mean_nominal": 28932282.507883668,
+    "mean_saa": 30349203.410573553
+   },
+   "mnl": {
+    "cv_nominal": 0.02598,
+    "cv_saa": 0.01464,
+    "ratio": 1.7747,
+    "ci95": [
+     1.6661,
+     10.4018
+    ],
+    "mean_nominal": 33289184.899754405,
+    "mean_saa": 32790154.936757788
+   },
+   "decay": {
+    "cv_nominal": 0.23913,
+    "cv_saa": 0.22004,
+    "ratio": 1.0868,
+    "ci95": [
+     1.0259,
+     1.1709
+    ],
+    "mean_nominal": 24632710.237100124,
+    "mean_saa": 27980463.92980786
+   },
+   "ca_mnl": {
+    "cv_nominal": 0.02144,
+    "cv_saa": 0.00994,
+    "ratio": 2.1569,
+    "ci95": [
+     1.9816,
+     6.6614
+    ],
+    "mean_nominal": 33352419.565859333,
+    "mean_saa": 32826220.819183663
+   },
+   "logistic": {
+    "cv_nominal": 0.1958,
+    "cv_saa": 0.20134,
+    "ratio": 0.9725,
+    "ci95": [
+     0.9394,
+     1.0053
+    ],
+    "mean_nominal": 25758877.87208192,
+    "mean_saa": 26951362.586397685
+   },
+   "decision": "SUPPORTED",
+   "rule": "native model: SUPPORTED if lower 95% bound of CV ratio (nominal/SAA) > 1.05; NOT SUPPORTED if upper < 1.0; else INCONCLUSIVE"
+  }
+ },
+ "real": {
+  "Aksu_P2_constant": {
+   "scale": 0.18638002413909727,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 6894365.855539603,
+     "final": 2298121.9518465344,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.1503,
+     "increments": [
+      3.7276,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.3276
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 10288347.038833706,
+     "final": 4409753.010347386,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.1903,
+     "increments": [
+      3.7276,
+      1.8638,
+      1.8638
+     ],
+     "unspent_final": 0.2052
+    },
+    "early": {
+     "status": "OK",
+     "cum": 17028589.73264344,
+     "final": 7365233.890398452,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.2591,
+     "increments": [
+      3.7276,
+      11.1828,
+      0.0
+     ],
+     "unspent_final": 0.0104
+    },
+    "late": {
+     "status": "OK",
+     "cum": 11961477.79409152,
+     "final": 7365233.890398452,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.2591,
+     "increments": [
+      3.7276,
+      0.0,
+      11.1828
+     ],
+     "unspent_final": 0.0104
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 12341174.573597321,
+     "final": 7267848.319687483,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.2369,
+     "increments": [
+      3.7276,
+      0.9319,
+      10.2509
+     ],
+     "unspent_final": 0.2104
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 9886139.40816831,
+     "final": 4007545.3796819905,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.1789,
+     "increments": [
+      3.7276,
+      1.8638,
+      0.9319
+     ],
+     "unspent_final": 0.1233
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 9772408.375536358,
+     "final": 5176164.471843289,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.219,
+     "increments": [
+      3.7276,
+      -0.1638,
+      5.5914
+     ],
+     "unspent_final": 0.2052
+    }
+   }
+  },
+  "Aksu_P2_growth": {
+   "scale": 0.18638002413909727,
+   "growth": true,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 6987306.545666049,
+     "final": 2355911.448625292,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.1503,
+     "increments": [
+      3.7276,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.3276
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 10719477.215884654,
+     "final": 4703748.52308429,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.1903,
+     "increments": [
+      3.7276,
+      1.8638,
+      1.8638
+     ],
+     "unspent_final": 0.2052
+    },
+    "early": {
+     "status": "OK",
+     "cum": 18050898.044231933,
+     "final": 8031371.288919285,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.2352,
+     "increments": [
+      3.7276,
+      11.1828,
+      0.0
+     ],
+     "unspent_final": 0.1604
+    },
+    "late": {
+     "status": "OK",
+     "cum": 12626084.644905416,
+     "final": 7994689.54786466,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.2529,
+     "increments": [
+      3.7276,
+      0.0,
+      11.1828
+     ],
+     "unspent_final": 0.1604
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 13197761.882259348,
+     "final": 8059392.566923084,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.2372,
+     "increments": [
+      3.7276,
+      0.9319,
+      10.2509
+     ],
+     "unspent_final": 0.1604
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 10298668.237911614,
+     "final": 4282939.54511125,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.1789,
+     "increments": [
+      3.7276,
+      1.8638,
+      0.9319
+     ],
+     "unspent_final": 0.1233
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 10138549.157969305,
+     "final": 5507154.060928549,
+     "init": 2298121.9518465344,
+     "final_PA15": 0.219,
+     "increments": [
+      3.7276,
+      -0.1638,
+      5.5914
+     ],
+     "unspent_final": 0.2052
+    }
+   }
+  },
+  "Aksu_P6_constant": {
+   "scale": 0.18638002413909727,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 6851001.9615016,
+     "final": 2283667.3205005336,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.1397,
+     "increments": [
+      3.7276,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.3276
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 10046892.156717228,
+     "final": 4282000.055170937,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.1783,
+     "increments": [
+      3.7276,
+      1.8638,
+      1.8638
+     ],
+     "unspent_final": 0.2052
+    },
+    "early": {
+     "status": "OK",
+     "cum": 16710114.74263111,
+     "final": 7213223.711065288,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.2333,
+     "increments": [
+      3.7276,
+      11.1828,
+      0.0
+     ],
+     "unspent_final": 0.1604
+    },
+    "late": {
+     "status": "OK",
+     "cum": 11780558.352066355,
+     "final": 7213223.711065288,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.2333,
+     "increments": [
+      3.7276,
+      0.0,
+      11.1828
+     ],
+     "unspent_final": 0.1604
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 12274743.077439245,
+     "final": 7213223.711065288,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.2333,
+     "increments": [
+      3.7276,
+      0.9319,
+      10.2509
+     ],
+     "unspent_final": 0.1604
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 9645951.81673493,
+     "final": 3881059.7151886397,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.1765,
+     "increments": [
+      3.7276,
+      1.8638,
+      0.9319
+     ],
+     "unspent_final": 0.1233
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 9538185.536803402,
+     "final": 4970850.895802334,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.1781,
+     "increments": [
+      3.7276,
+      -0.1638,
+      5.5914
+     ],
+     "unspent_final": 0.0052
+    }
+   }
+  },
+  "Aksu_P6_growth": {
+   "scale": 0.18638002413909727,
+   "growth": true,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 6945518.465596722,
+     "final": 2342872.9600524777,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.1397,
+     "increments": [
+      3.7276,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.3276
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 10405882.199855508,
+     "final": 4530445.194455549,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.1783,
+     "increments": [
+      3.7276,
+      1.8638,
+      1.8638
+     ],
+     "unspent_final": 0.2052
+    },
+    "early": {
+     "status": "OK",
+     "cum": 17917893.624484595,
+     "final": 8006832.141630103,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.2304,
+     "increments": [
+      3.7276,
+      11.1828,
+      0.0
+     ],
+     "unspent_final": 0.1604
+    },
+    "late": {
+     "status": "OK",
+     "cum": 12609477.647174347,
+     "final": 8006832.141630103,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.2304,
+     "increments": [
+      3.7276,
+      0.0,
+      11.1828
+     ],
+     "unspent_final": 0.1604
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 13115433.52340659,
+     "final": 8006832.141630103,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.2304,
+     "increments": [
+      3.7276,
+      0.9319,
+      10.2509
+     ],
+     "unspent_final": 0.1604
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 9988804.620814808,
+     "final": 4113367.6154148476,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.1669,
+     "increments": [
+      3.7276,
+      1.8638,
+      0.9319
+     ],
+     "unspent_final": 0.1233
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 9918886.30317967,
+     "final": 5316240.797635427,
+     "init": 2283667.3205005336,
+     "final_PA15": 0.1781,
+     "increments": [
+      3.7276,
+      -0.1638,
+      5.5914
+     ],
+     "unspent_final": 0.0052
+    }
+   }
+  },
+  "Kaş_P2": {
+   "scale": 0.12077630164000804,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 4376422.642336199,
+     "final": 1458807.5474453997,
+     "init": 1458807.5474453997,
+     "final_PA15": 0.0795,
+     "increments": [
+      2.4155,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.0655
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 5989791.622825858,
+     "final": 2637310.827916236,
+     "init": 1458807.5474453997,
+     "final_PA15": 0.1771,
+     "increments": [
+      2.4155,
+      1.2078,
+      1.2078
+     ],
+     "unspent_final": 0.1311
+    },
+    "early": {
+     "status": "OK",
+     "cum": 9832540.72692626,
+     "final": 4186866.5897404295,
+     "init": 1458807.5474453997,
+     "final_PA15": 0.311,
+     "increments": [
+      2.4155,
+      7.2466,
+      0.0
+     ],
+     "unspent_final": 0.0621
+    },
+    "late": {
+     "status": "OK",
+     "cum": 7104481.684631228,
+     "final": 4186866.5897404295,
+     "init": 1458807.5474453997,
+     "final_PA15": 0.311,
+     "increments": [
+      2.4155,
+      0.0,
+      7.2466
+     ],
+     "unspent_final": 0.0621
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 7421075.0709063895,
+     "final": 4186866.5897404295,
+     "init": 1458807.5474453997,
+     "final_PA15": 0.311,
+     "increments": [
+      2.4155,
+      0.6039,
+      6.6427
+     ],
+     "unspent_final": 0.0621
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 5674187.714536516,
+     "final": 2321706.9196268935,
+     "init": 1458807.5474453997,
+     "final_PA15": 0.1771,
+     "increments": [
+      2.4155,
+      1.2078,
+      0.6039
+     ],
+     "unspent_final": 0.1772
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 6029519.77063363,
+     "final": 3111904.6757428315,
+     "init": 1458807.5474453997,
+     "final_PA15": 0.209,
+     "increments": [
+      2.4155,
+      -0.0328,
+      3.6233
+     ],
+     "unspent_final": 0.2561
+    }
+   }
+  },
+  "Kaş_P6": {
+   "scale": 0.12077630164000804,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 4411561.372336807,
+     "final": 1470520.4574456024,
+     "init": 1470520.4574456024,
+     "final_PA15": 0.1084,
+     "increments": [
+      2.4155,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.0655
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 6024167.58503632,
+     "final": 2644576.1615009536,
+     "init": 1470520.4574456024,
+     "final_PA15": 0.165,
+     "increments": [
+      2.4155,
+      1.2078,
+      1.2078
+     ],
+     "unspent_final": 0.1311
+    },
+    "early": {
+     "status": "OK",
+     "cum": 9825229.218433984,
+     "final": 4177354.3804941904,
+     "init": 1470520.4574456024,
+     "final_PA15": 0.3073,
+     "increments": [
+      2.4155,
+      7.2466,
+      0.0
+     ],
+     "unspent_final": 0.0621
+    },
+    "late": {
+     "status": "OK",
+     "cum": 7118395.295385395,
+     "final": 4177354.3804941904,
+     "init": 1470520.4574456024,
+     "final_PA15": 0.3073,
+     "increments": [
+      2.4155,
+      0.0,
+      7.2466
+     ],
+     "unspent_final": 0.0621
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 7118395.295385395,
+     "final": 4177354.3804941904,
+     "init": 1470520.4574456024,
+     "final_PA15": 0.3073,
+     "increments": [
+      2.4155,
+      0.6039,
+      6.6427
+     ],
+     "unspent_final": 0.0621
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 5709392.218893368,
+     "final": 2329800.7953580013,
+     "init": 1470520.4574456024,
+     "final_PA15": 0.165,
+     "increments": [
+      2.4155,
+      1.2078,
+      0.6039
+     ],
+     "unspent_final": 0.1772
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 6032905.561452382,
+     "final": 3091864.6465611774,
+     "init": 1470520.4574456024,
+     "final_PA15": 0.2089,
+     "increments": [
+      2.4155,
+      -0.0328,
+      3.6233
+     ],
+     "unspent_final": 0.2561
+    }
+   }
+  },
+  "Kaş_REF": {
+   "scale": 0.12077630164000804,
+   "budgets": {
+    "20": {
+     "G1": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 3,
+      "sites": 2,
+      "PA15": 0.0795
+     },
+     "G5": {
+      "F_rel_G4_pct": 0.107,
+      "machines": 3,
+      "sites": 2,
+      "PA15": 0.124
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 3,
+      "sites": 2,
+      "PA15": 0.0795
+     }
+    },
+    "40": {
+     "G1": {
+      "F_rel_G4_pct": -0.323,
+      "machines": 6,
+      "sites": 4,
+      "PA15": 0.1771
+     },
+     "G5": {
+      "F_rel_G4_pct": -0.309,
+      "machines": 6,
+      "sites": 4,
+      "PA15": 0.1514
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 6,
+      "sites": 4,
+      "PA15": 0.165
+     }
+    },
+    "80": {
+     "G1": {
+      "F_rel_G4_pct": -0.1,
+      "machines": 12,
+      "sites": 9,
+      "PA15": 0.311
+     },
+     "G5": {
+      "F_rel_G4_pct": -3.624,
+      "machines": 12,
+      "sites": 9,
+      "PA15": 0.255
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 12,
+      "sites": 9,
+      "PA15": 0.311
+     }
+    }
+   }
+  },
+  "Kemer_P2": {
+   "scale": 0.19489081180877257,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 8375928.38120906,
+     "final": 2791976.1270696865,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.3034,
+     "increments": [
+      3.8978,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.0478
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 11766751.624314861,
+     "final": 5084750.956377214,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.4535,
+     "increments": [
+      3.8978,
+      1.9489,
+      1.9489
+     ],
+     "unspent_final": 0.0956
+    },
+    "early": {
+     "status": "OK",
+     "cum": 20280004.89689973,
+     "final": 8744014.384915022,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.7391,
+     "increments": [
+      3.8978,
+      11.6934,
+      0.0
+     ],
+     "unspent_final": 0.0413
+    },
+    "late": {
+     "status": "OK",
+     "cum": 14327966.639054395,
+     "final": 8744014.384915022,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.7391,
+     "increments": [
+      3.8978,
+      0.0,
+      11.6934
+     ],
+     "unspent_final": 0.0413
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 14888112.529805182,
+     "final": 8744014.384915022,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.7391,
+     "increments": [
+      3.8978,
+      0.9745,
+      10.719
+     ],
+     "unspent_final": 0.0413
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 11052332.881054046,
+     "final": 4370332.213116398,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.4408,
+     "increments": [
+      3.8978,
+      1.9489,
+      0.9745
+     ],
+     "unspent_final": 0.4212
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 11735424.798958264,
+     "final": 6151472.54481889,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.5973,
+     "increments": [
+      3.8978,
+      -0.0239,
+      5.8467
+     ],
+     "unspent_final": 0.1206
+    }
+   }
+  },
+  "Kemer_P6": {
+   "scale": 0.19489081180877257,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 8375928.38120906,
+     "final": 2791976.1270696865,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.3034,
+     "increments": [
+      3.8978,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.0478
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 11732591.757765882,
+     "final": 5057206.571114433,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.3908,
+     "increments": [
+      3.8978,
+      1.9489,
+      1.9489
+     ],
+     "unspent_final": 0.0956
+    },
+    "early": {
+     "status": "OK",
+     "cum": 19808817.619762678,
+     "final": 8508420.746346496,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.5966,
+     "increments": [
+      3.8978,
+      11.6934,
+      0.0
+     ],
+     "unspent_final": 0.1913
+    },
+    "late": {
+     "status": "OK",
+     "cum": 14092373.00048587,
+     "final": 8508420.746346496,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.5966,
+     "increments": [
+      3.8978,
+      0.0,
+      11.6934
+     ],
+     "unspent_final": 0.1913
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 14568077.57590377,
+     "final": 8485147.991892181,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.6617,
+     "increments": [
+      3.8978,
+      0.9745,
+      10.719
+     ],
+     "unspent_final": 0.1913
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 11050312.946997099,
+     "final": 4374927.76034565,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.4756,
+     "increments": [
+      3.8978,
+      1.9489,
+      0.9745
+     ],
+     "unspent_final": 0.4212
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 11639798.711387353,
+     "final": 6055846.45724798,
+     "init": 2791976.1270696865,
+     "final_PA15": 0.4622,
+     "increments": [
+      3.8978,
+      -0.0239,
+      5.8467
+     ],
+     "unspent_final": 0.1206
+    }
+   }
+  },
+  "Kemer_REF": {
+   "scale": 0.19489081180877257,
+   "budgets": {
+    "20": {
+     "G1": {
+      "F_rel_G4_pct": -1.761,
+      "machines": 5,
+      "sites": 3,
+      "PA15": 0.3426
+     },
+     "G5": {
+      "F_rel_G4_pct": -0.371,
+      "machines": 5,
+      "sites": 3,
+      "PA15": 0.2666
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 5,
+      "sites": 3,
+      "PA15": 0.3034
+     }
+    },
+    "40": {
+     "G1": {
+      "F_rel_G4_pct": -1.55,
+      "machines": 10,
+      "sites": 6,
+      "PA15": 0.4135
+     },
+     "G5": {
+      "F_rel_G4_pct": -3.24,
+      "machines": 10,
+      "sites": 6,
+      "PA15": 0.3546
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 10,
+      "sites": 6,
+      "PA15": 0.3828
+     }
+    },
+    "80": {
+     "G1": {
+      "F_rel_G4_pct": -0.885,
+      "machines": 19,
+      "sites": 15,
+      "PA15": 0.7216
+     },
+     "G5": {
+      "F_rel_G4_pct": -4.451,
+      "machines": 20,
+      "sites": 12,
+      "PA15": 0.6554
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 19,
+      "sites": 16,
+      "PA15": 0.7391
+     }
+    }
+   }
+  },
+  "Kumluca_P2": {
+   "scale": 0.13927183079611813,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 5444829.26181937,
+     "final": 1814943.0872731232,
+     "init": 1814943.0872731232,
+     "final_PA15": 0.1554,
+     "increments": [
+      2.7854,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.2354
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 7458167.774181131,
+     "final": 3041464.992407012,
+     "init": 1814943.0872731232,
+     "final_PA15": 0.1945,
+     "increments": [
+      2.7854,
+      1.3927,
+      1.3927
+     ],
+     "unspent_final": 0.6709
+    },
+    "early": {
+     "status": "OK",
+     "cum": 13271092.35800361,
+     "final": 5728074.635365244,
+     "init": 1814943.0872731232,
+     "final_PA15": 0.3128,
+     "increments": [
+      2.7854,
+      8.3563,
+      0.0
+     ],
+     "unspent_final": 0.0917
+    },
+    "late": {
+     "status": "OK",
+     "cum": 9357960.80991149,
+     "final": 5728074.635365244,
+     "init": 1814943.0872731232,
+     "final_PA15": 0.3128,
+     "increments": [
+      2.7854,
+      0.0,
+      8.3563
+     ],
+     "unspent_final": 0.0917
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 9827569.168906633,
+     "final": 5728074.635365244,
+     "init": 1814943.0872731232,
+     "final_PA15": 0.3128,
+     "increments": [
+      2.7854,
+      0.6964,
+      7.66
+     ],
+     "unspent_final": 0.0917
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 7018462.476275114,
+     "final": 2601759.694500996,
+     "init": 1814943.0872731232,
+     "final_PA15": 0.1828,
+     "increments": [
+      2.7854,
+      1.3927,
+      0.6964
+     ],
+     "unspent_final": 0.8245
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 7611741.262880444,
+     "final": 3981855.088334197,
+     "init": 1814943.0872731232,
+     "final_PA15": 0.2522,
+     "increments": [
+      2.7854,
+      -0.1177,
+      4.1782
+     ],
+     "unspent_final": 0.0459
+    }
+   }
+  },
+  "Kumluca_P6": {
+   "scale": 0.13927183079611813,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 5330682.773501518,
+     "final": 1776894.2578338394,
+     "init": 1776894.2578338394,
+     "final_PA15": 0.1622,
+     "increments": [
+      2.7854,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.2354
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 7650762.209985737,
+     "final": 3327856.3512394014,
+     "init": 1776894.2578338394,
+     "final_PA15": 0.2123,
+     "increments": [
+      2.7854,
+      1.3927,
+      1.3927
+     ],
+     "unspent_final": 0.0209
+    },
+    "early": {
+     "status": "OK",
+     "cum": 12709467.416506842,
+     "final": 5466286.579336502,
+     "init": 1776894.2578338394,
+     "final_PA15": 0.2559,
+     "increments": [
+      2.7854,
+      8.3563,
+      0.0
+     ],
+     "unspent_final": 0.0417
+    },
+    "late": {
+     "status": "OK",
+     "cum": 9020075.09500418,
+     "final": 5466286.579336502,
+     "init": 1776894.2578338394,
+     "final_PA15": 0.2559,
+     "increments": [
+      2.7854,
+      0.0,
+      8.3563
+     ],
+     "unspent_final": 0.0417
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 9429051.72182224,
+     "final": 5434470.062071018,
+     "init": 1776894.2578338394,
+     "final_PA15": 0.2376,
+     "increments": [
+      2.7854,
+      0.6964,
+      7.66
+     ],
+     "unspent_final": 0.0417
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 7185625.789295388,
+     "final": 2862719.9305490535,
+     "init": 1776894.2578338394,
+     "final_PA15": 0.1849,
+     "increments": [
+      2.7854,
+      1.3927,
+      0.6964
+     ],
+     "unspent_final": 0.1745
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 7518036.57832513,
+     "final": 3964248.0626574517,
+     "init": 1776894.2578338394,
+     "final_PA15": 0.2357,
+     "increments": [
+      2.7854,
+      -0.1177,
+      4.1782
+     ],
+     "unspent_final": 0.0459
+    }
+   }
+  },
+  "Kumluca_REF": {
+   "scale": 0.13927183079611813,
+   "budgets": {
+    "20": {
+     "G1": {
+      "F_rel_G4_pct": -0.814,
+      "machines": 3,
+      "sites": 3,
+      "PA15": 0.1558
+     },
+     "G5": {
+      "F_rel_G4_pct": -4.309,
+      "machines": 3,
+      "sites": 3,
+      "PA15": 0.132
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 3,
+      "sites": 3,
+      "PA15": 0.1554
+     }
+    },
+    "40": {
+     "G1": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 6,
+      "sites": 6,
+      "PA15": 0.2043
+     },
+     "G5": {
+      "F_rel_G4_pct": 5.668,
+      "machines": 7,
+      "sites": 5,
+      "PA15": 0.2123
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 6,
+      "sites": 6,
+      "PA15": 0.2043
+     }
+    },
+    "80": {
+     "G1": {
+      "F_rel_G4_pct": -3.235,
+      "machines": 13,
+      "sites": 11,
+      "PA15": 0.2764
+     },
+     "G5": {
+      "F_rel_G4_pct": -5.327,
+      "machines": 14,
+      "sites": 10,
+      "PA15": 0.3021
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 13,
+      "sites": 13,
+      "PA15": 0.2809
+     }
+    }
+   }
+  },
+  "Muratpaşa_P2": {
+   "scale": 1.0,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 48386433.66980775,
+     "final": 16128811.22326925,
+     "init": 16128811.22326925,
+     "final_PA15": 0.4871,
+     "increments": [
+      20.0,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.5
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 70825927.97216304,
+     "final": 30678379.339694962,
+     "init": 16128811.22326925,
+     "final_PA15": 0.805,
+     "increments": [
+      20.0,
+      10.0,
+      10.0
+     ],
+     "unspent_final": 0.15
+    },
+    "early": {
+     "status": "OK",
+     "cum": 128229467.86420244,
+     "final": 56050328.32046659,
+     "init": 16128811.22326925,
+     "final_PA15": 0.8607,
+     "increments": [
+      20.0,
+      60.0,
+      0.0
+     ],
+     "unspent_final": 0.3
+    },
+    "late": {
+     "status": "OK",
+     "cum": 88307950.76700509,
+     "final": 56050328.32046659,
+     "init": 16128811.22326925,
+     "final_PA15": 0.8607,
+     "increments": [
+      20.0,
+      0.0,
+      60.0
+     ],
+     "unspent_final": 0.3
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 92462796.45543785,
+     "final": 56058105.492560156,
+     "init": 16128811.22326925,
+     "final_PA15": 0.8597,
+     "increments": [
+      20.0,
+      5.0,
+      55.0
+     ],
+     "unspent_final": 0.3
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 67321597.82887216,
+     "final": 27174049.196404085,
+     "init": 16128811.22326925,
+     "final_PA15": 0.746,
+     "increments": [
+      20.0,
+      10.0,
+      5.0
+     ],
+     "unspent_final": 0.3
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 69342943.27762584,
+     "final": 37085320.83108734,
+     "init": 16128811.22326925,
+     "final_PA15": 0.8391,
+     "increments": [
+      20.0,
+      -0.25,
+      30.0
+     ],
+     "unspent_final": 0.05
+    }
+   }
+  },
+  "Muratpaşa_P6": {
+   "scale": 1.0,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 48386433.66980775,
+     "final": 16128811.22326925,
+     "init": 16128811.22326925,
+     "final_PA15": 0.4871,
+     "increments": [
+      20.0,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.5
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 70792930.06803326,
+     "final": 30647569.08656066,
+     "init": 16128811.22326925,
+     "final_PA15": 0.7774,
+     "increments": [
+      20.0,
+      10.0,
+      10.0
+     ],
+     "unspent_final": 0.15
+    },
+    "early": {
+     "status": "OK",
+     "cum": 128355998.61048788,
+     "final": 56113593.69360931,
+     "init": 16128811.22326925,
+     "final_PA15": 0.8583,
+     "increments": [
+      20.0,
+      60.0,
+      0.0
+     ],
+     "unspent_final": 0.3
+    },
+    "late": {
+     "status": "OK",
+     "cum": 88371216.1401478,
+     "final": 56113593.69360931,
+     "init": 16128811.22326925,
+     "final_PA15": 0.8583,
+     "increments": [
+      20.0,
+      0.0,
+      60.0
+     ],
+     "unspent_final": 0.3
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 92530238.34346059,
+     "final": 56125547.38058289,
+     "init": 16128811.22326925,
+     "final_PA15": 0.8583,
+     "increments": [
+      20.0,
+      5.0,
+      55.0
+     ],
+     "unspent_final": 0.3
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 67288633.76833789,
+     "final": 27143272.786865287,
+     "init": 16128811.22326925,
+     "final_PA15": 0.7468,
+     "increments": [
+      20.0,
+      10.0,
+      5.0
+     ],
+     "unspent_final": 0.3
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 69408032.32934454,
+     "final": 37150409.88280603,
+     "init": 16128811.22326925,
+     "final_PA15": 0.8346,
+     "increments": [
+      20.0,
+      -0.25,
+      30.0
+     ],
+     "unspent_final": 0.05
+    }
+   }
+  },
+  "Muratpaşa_REF": {
+   "scale": 1.0,
+   "budgets": {
+    "20": {
+     "G1": {
+      "F_rel_G4_pct": -1.125,
+      "machines": 26,
+      "sites": 14,
+      "PA15": 0.3767
+     },
+     "G5": {
+      "F_rel_G4_pct": 0.026,
+      "machines": 26,
+      "sites": 15,
+      "PA15": 0.5822
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 26,
+      "sites": 13,
+      "PA15": 0.4871
+     }
+    },
+    "40": {
+     "G1": {
+      "F_rel_G4_pct": -3.953,
+      "machines": 52,
+      "sites": 29,
+      "PA15": 0.5262
+     },
+     "G5": {
+      "F_rel_G4_pct": 0.004,
+      "machines": 53,
+      "sites": 27,
+      "PA15": 0.765
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 53,
+      "sites": 27,
+      "PA15": 0.7992
+     }
+    },
+    "80": {
+     "G1": {
+      "F_rel_G4_pct": -6.734,
+      "machines": 103,
+      "sites": 63,
+      "PA15": 0.5545
+     },
+     "G5": {
+      "F_rel_G4_pct": -0.817,
+      "machines": 106,
+      "sites": 55,
+      "PA15": 0.8498
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 106,
+      "sites": 54,
+      "PA15": 0.8625
+     }
+    }
+   }
+  },
+  "İbradı_P2": {
+   "scale": 0.08499999999999999,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 450797.95309054677,
+     "final": 150265.9843635156,
+     "init": 150265.9843635156,
+     "final_PA15": 0.4982,
+     "increments": [
+      1.7,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.0
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 505428.4774100217,
+     "final": 182140.6313098648,
+     "init": 150265.9843635156,
+     "final_PA15": 0.582,
+     "increments": [
+      1.7,
+      0.85,
+      0.85
+     ],
+     "unspent_final": 0.0
+    },
+    "early": {
+     "status": "OK",
+     "cum": 537207.0296955637,
+     "final": 193470.52266602404,
+     "init": 150265.9843635156,
+     "final_PA15": 0.582,
+     "increments": [
+      1.7,
+      5.1,
+      0.0
+     ],
+     "unspent_final": 0.0
+    },
+    "late": {
+     "status": "OK",
+     "cum": 494002.49139305524,
+     "final": 193470.52266602404,
+     "init": 150265.9843635156,
+     "final_PA15": 0.582,
+     "increments": [
+      1.7,
+      0.0,
+      5.1
+     ],
+     "unspent_final": 0.0
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 494002.49139305524,
+     "final": 193470.52266602404,
+     "init": 150265.9843635156,
+     "final_PA15": 0.582,
+     "increments": [
+      1.7,
+      0.425,
+      4.675
+     ],
+     "unspent_final": 0.0
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 496309.70783679816,
+     "final": 173021.86173664127,
+     "init": 150265.9843635156,
+     "final_PA15": 0.5798,
+     "increments": [
+      1.7,
+      0.85,
+      0.425
+     ],
+     "unspent_final": 0.425
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 484835.8002248128,
+     "final": 184303.83149778162,
+     "init": 150265.9843635156,
+     "final_PA15": 0.582,
+     "increments": [
+      1.7,
+      -0.0,
+      2.55
+     ],
+     "unspent_final": 0.2
+    }
+   }
+  },
+  "İbradı_P6": {
+   "scale": 0.08499999999999999,
+   "growth": false,
+   "paths": {
+    "none": {
+     "status": "OK",
+     "cum": 450797.95309054677,
+     "final": 150265.9843635156,
+     "init": 150265.9843635156,
+     "final_PA15": 0.4982,
+     "increments": [
+      1.7,
+      0.0,
+      0.0
+     ],
+     "unspent_final": 0.0
+    },
+    "gradual": {
+     "status": "OK",
+     "cum": 505428.4774100217,
+     "final": 182140.6313098648,
+     "init": 150265.9843635156,
+     "final_PA15": 0.582,
+     "increments": [
+      1.7,
+      0.85,
+      0.85
+     ],
+     "unspent_final": 0.0
+    },
+    "early": {
+     "status": "OK",
+     "cum": 537207.0296955637,
+     "final": 193470.52266602404,
+     "init": 150265.9843635156,
+     "final_PA15": 0.582,
+     "increments": [
+      1.7,
+      5.1,
+      0.0
+     ],
+     "unspent_final": 0.0
+    },
+    "late": {
+     "status": "OK",
+     "cum": 494002.49139305524,
+     "final": 193470.52266602404,
+     "init": 150265.9843635156,
+     "final_PA15": 0.582,
+     "increments": [
+      1.7,
+      0.0,
+      5.1
+     ],
+     "unspent_final": 0.0
+    },
+    "irregular": {
+     "status": "OK",
+     "cum": 494002.49139305524,
+     "final": 193470.52266602404,
+     "init": 150265.9843635156,
+     "final_PA15": 0.582,
+     "increments": [
+      1.7,
+      0.425,
+      4.675
+     ],
+     "unspent_final": 0.0
+    },
+    "declining": {
+     "status": "OK",
+     "cum": 496309.70783679816,
+     "final": 173021.86173664127,
+     "init": 150265.9843635156,
+     "final_PA15": 0.5798,
+     "increments": [
+      1.7,
+      0.85,
+      0.425
+     ],
+     "unspent_final": 0.425
+    },
+    "withdraw_half": {
+     "status": "OK",
+     "cum": 484835.8002248128,
+     "final": 184303.83149778162,
+     "init": 150265.9843635156,
+     "final_PA15": 0.582,
+     "increments": [
+      1.7,
+      -0.0,
+      2.55
+     ],
+     "unspent_final": 0.2
+    }
+   }
+  },
+  "İbradı_REF": {
+   "scale": 0.08499999999999999,
+   "budgets": {
+    "20": {
+     "G1": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 2,
+      "sites": 2,
+      "PA15": 0.4982
+     },
+     "G5": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 2,
+      "sites": 2,
+      "PA15": 0.4982
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 2,
+      "sites": 2,
+      "PA15": 0.4982
+     },
+     "EXACT": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 2,
+      "sites": 2,
+      "PA15": 0.4982
+     },
+     "gap_to_exact_pct": {
+      "G1": 0.0,
+      "G5": 0.0,
+      "G4": 0.0,
+      "EXACT": 0.0
+     }
+    },
+    "40": {
+     "G1": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 4,
+      "sites": 4,
+      "PA15": 0.582
+     },
+     "G5": {
+      "F_rel_G4_pct": 0.609,
+      "machines": 3,
+      "sites": 3,
+      "PA15": 0.5798
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 4,
+      "sites": 4,
+      "PA15": 0.582
+     },
+     "EXACT": {
+      "F_rel_G4_pct": 0.609,
+      "machines": 3,
+      "sites": 3,
+      "PA15": 0.5798
+     },
+     "gap_to_exact_pct": {
+      "G1": 0.6053,
+      "G5": 0.0,
+      "G4": 0.6053,
+      "EXACT": 0.0
+     }
+    },
+    "80": {
+     "G1": {
+      "F_rel_G4_pct": -2.642,
+      "machines": 6,
+      "sites": 4,
+      "PA15": 0.582
+     },
+     "G5": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 5,
+      "sites": 4,
+      "PA15": 0.582
+     },
+     "G4": {
+      "F_rel_G4_pct": 0.0,
+      "machines": 5,
+      "sites": 4,
+      "PA15": 0.582
+     },
+     "EXACT": {
+      "F_rel_G4_pct": 3.076,
+      "machines": 4,
+      "sites": 4,
+      "PA15": 0.582
+     },
+     "gap_to_exact_pct": {
+      "G1": 5.547,
+      "G5": 2.984,
+      "G4": 2.984,
+      "EXACT": 0.0
+     }
+    }
+   }
+  },
+  "_summary_P2_vs_P6": {
+   "Muratpaşa": {
+    "P2_vs_P6_cum_rel_pct": {
+     "none": 0.0,
+     "gradual": 0.047,
+     "early": -0.099,
+     "late": -0.072,
+     "irregular": -0.073,
+     "declining": 0.049,
+     "withdraw_half": -0.094
+    },
+    "P2_final_PA15": {
+     "none": 0.4871,
+     "gradual": 0.805,
+     "early": 0.8607,
+     "late": 0.8607,
+     "irregular": 0.8597,
+     "declining": 0.746,
+     "withdraw_half": 0.8391
+    },
+    "P6_final_PA15": {
+     "none": 0.4871,
+     "gradual": 0.7774,
+     "early": 0.8583,
+     "late": 0.8583,
+     "irregular": 0.8583,
+     "declining": 0.7468,
+     "withdraw_half": 0.8346
+    }
+   },
+   "Kemer": {
+    "P2_vs_P6_cum_rel_pct": {
+     "none": 0.0,
+     "gradual": 0.291,
+     "early": 2.379,
+     "late": 1.672,
+     "irregular": 2.197,
+     "declining": 0.018,
+     "withdraw_half": 0.822
+    },
+    "P2_final_PA15": {
+     "none": 0.3034,
+     "gradual": 0.4535,
+     "early": 0.7391,
+     "late": 0.7391,
+     "irregular": 0.7391,
+     "declining": 0.4408,
+     "withdraw_half": 0.5973
+    },
+    "P6_final_PA15": {
+     "none": 0.3034,
+     "gradual": 0.3908,
+     "early": 0.5966,
+     "late": 0.5966,
+     "irregular": 0.6617,
+     "declining": 0.4756,
+     "withdraw_half": 0.4622
+    }
+   },
+   "Kaş": {
+    "P2_vs_P6_cum_rel_pct": {
+     "none": -0.797,
+     "gradual": -0.571,
+     "early": 0.074,
+     "late": -0.195,
+     "irregular": 4.252,
+     "declining": -0.617,
+     "withdraw_half": -0.056
+    },
+    "P2_final_PA15": {
+     "none": 0.0795,
+     "gradual": 0.1771,
+     "early": 0.311,
+     "late": 0.311,
+     "irregular": 0.311,
+     "declining": 0.1771,
+     "withdraw_half": 0.209
+    },
+    "P6_final_PA15": {
+     "none": 0.1084,
+     "gradual": 0.165,
+     "early": 0.3073,
+     "late": 0.3073,
+     "irregular": 0.3073,
+     "declining": 0.165,
+     "withdraw_half": 0.2089
+    }
+   },
+   "Kumluca": {
+    "P2_vs_P6_cum_rel_pct": {
+     "none": 2.141,
+     "gradual": -2.517,
+     "early": 4.419,
+     "late": 3.746,
+     "irregular": 4.226,
+     "declining": -2.326,
+     "withdraw_half": 1.246
+    },
+    "P2_final_PA15": {
+     "none": 0.1554,
+     "gradual": 0.1945,
+     "early": 0.3128,
+     "late": 0.3128,
+     "irregular": 0.3128,
+     "declining": 0.1828,
+     "withdraw_half": 0.2522
+    },
+    "P6_final_PA15": {
+     "none": 0.1622,
+     "gradual": 0.2123,
+     "early": 0.2559,
+     "late": 0.2559,
+     "irregular": 0.2376,
+     "declining": 0.1849,
+     "withdraw_half": 0.2357
+    }
+   },
+   "İbradı": {
+    "P2_vs_P6_cum_rel_pct": {
+     "none": 0.0,
+     "gradual": 0.0,
+     "early": 0.0,
+     "late": 0.0,
+     "irregular": 0.0,
+     "declining": 0.0,
+     "withdraw_half": 0.0
+    },
+    "P2_final_PA15": {
+     "none": 0.4982,
+     "gradual": 0.582,
+     "early": 0.582,
+     "late": 0.582,
+     "irregular": 0.582,
+     "declining": 0.5798,
+     "withdraw_half": 0.582
+    },
+    "P6_final_PA15": {
+     "none": 0.4982,
+     "gradual": 0.582,
+     "early": 0.582,
+     "late": 0.582,
+     "irregular": 0.582,
+     "declining": 0.5798,
+     "withdraw_half": 0.582
+    }
+   },
+   "Aksu_constant": {
+    "P2_vs_P6_cum_rel_pct": {
+     "none": 0.633,
+     "gradual": 2.403,
+     "early": 1.906,
+     "late": 1.536,
+     "irregular": 0.541,
+     "declining": 2.49,
+     "withdraw_half": 2.456
+    },
+    "P2_final_PA15": {
+     "none": 0.1503,
+     "gradual": 0.1903,
+     "early": 0.2591,
+     "late": 0.2591,
+     "irregular": 0.2369,
+     "declining": 0.1789,
+     "withdraw_half": 0.219
+    },
+    "P6_final_PA15": {
+     "none": 0.1397,
+     "gradual": 0.1783,
+     "early": 0.2333,
+     "late": 0.2333,
+     "irregular": 0.2333,
+     "declining": 0.1765,
+     "withdraw_half": 0.1781
+    }
+   },
+   "Aksu_growth": {
+    "P2_vs_P6_cum_rel_pct": {
+     "none": 0.602,
+     "gradual": 3.014,
+     "early": 0.742,
+     "late": 0.132,
+     "irregular": 0.628,
+     "declining": 3.102,
+     "withdraw_half": 2.215
+    },
+    "P2_final_PA15": {
+     "none": 0.1503,
+     "gradual": 0.1903,
+     "early": 0.2352,
+     "late": 0.2529,
+     "irregular": 0.2372,
+     "declining": 0.1789,
+     "withdraw_half": 0.219
+    },
+    "P6_final_PA15": {
+     "none": 0.1397,
+     "gradual": 0.1783,
+     "early": 0.2304,
+     "late": 0.2304,
+     "irregular": 0.2304,
+     "declining": 0.1669,
+     "withdraw_half": 0.1781
+    }
+   }
+  }
+ },
+ "static": {
+  "n_total": 300,
+  "n_error": 0,
+  "n": 300,
+  "by_regime_n": {
+   "scarcity": 108,
+   "transition": 96,
+   "access": 96
+  },
+  "infeasible_designs": {
+   "feas_G0": 10,
+   "feas_G1": 0,
+   "feas_G1L": 0,
+   "feas_G2": 0,
+   "feas_G2L": 0,
+   "feas_G3": 0,
+   "feas_G4": 0,
+   "feas_G3m": 0,
+   "feas_G5": 0
+  },
+  "H3": {
+   "mean_diff_pp": 3.1173,
+   "median_pp": 0.3992,
+   "lower_98_75": 2.5278,
+   "upper_98_75": 3.8208,
+   "wins_G4": 167,
+   "ties": 126,
+   "losses": 7,
+   "p_one_sided": 2.92005820808786e-31,
+   "threshold_pp": 0.5,
+   "decision": "SUPPORTED"
+  },
+  "H2": {
+   "mean_G5_minus_G4_scarcity_pp": -0.7991,
+   "mean_G5_minus_G4_access_pp": 8.7882,
+   "transition_pp": 2.36,
+   "interaction_pp": 9.5872,
+   "lower_98_75": 8.0106,
+   "upper_98_75": 11.1992,
+   "welch_p_one_sided": 1.6909412553358668e-25,
+   "mannwhitney_p": 1.180702746372524e-25,
+   "threshold_pp": 2.0,
+   "decision": "SUPPORTED"
+  },
+  "gaps_by_regime_pp": {
+   "access": {
+    "gap_G0": 1.5954,
+    "gap_G1": 0.8381,
+    "gap_G1L": 0.8381,
+    "gap_G2": 0.9945,
+    "gap_G2L": 0.9945,
+    "gap_G3": 0.2443,
+    "gap_G4": 0.3407,
+    "gap_G3m": 0.2443,
+    "gap_G5": 9.1288
+   },
+   "scarcity": {
+    "gap_G0": 6.9508,
+    "gap_G1": 7.237,
+    "gap_G1L": 7.1284,
+    "gap_G2": 1.3327,
+    "gap_G2L": 1.2408,
+    "gap_G3": 5.8256,
+    "gap_G4": 0.8235,
+    "gap_G3m": 6.5434,
+    "gap_G5": 0.0244
+   },
+   "transition": {
+    "gap_G0": 2.6579,
+    "gap_G1": 2.3873,
+    "gap_G1L": 2.3873,
+    "gap_G2": 1.782,
+    "gap_G2L": 1.7896,
+    "gap_G3": 0.4463,
+    "gap_G4": 0.3585,
+    "gap_G3m": 0.9707,
+    "gap_G5": 2.7185
+   }
+  },
+  "exact_share": {
+   "G0": 0.35,
+   "G1": 0.37,
+   "G1L": 0.37,
+   "G2": 0.5067,
+   "G2L": 0.51,
+   "G3": 0.64,
+   "G4": 0.79,
+   "G3m": 0.6067,
+   "G5": 0.5567
+  },
+  "_p_H2": 5.606246814499276e-19,
+  "_p_H3": 2.062378674833759e-18
+ },
+ "dyn": {
+  "n_seeds": 330,
+  "n_error": 0,
+  "H1": {
+   "mean_pp": 4.2181,
+   "median_pp": 1.5202,
+   "lower_98_75": 3.5284,
+   "upper_98_75": 5.0138,
+   "share_seeds_ER_pos": 0.7,
+   "sign_test_p": 2.897817305224548e-70,
+   "by_variant": {
+    "greenfield": 4.5993,
+    "incumbent": 3.8369
+   },
+   "by_regime": {
+    "access": 1.9314,
+    "scarcity": 5.7738,
+    "transition": 4.5997
+   },
+   "ER_bestopt_mean_pp": 4.1475,
+   "E1_share": 0.3985,
+   "threshold_pp": 1.0,
+   "decision": "SUPPORTED"
+  },
+  "_p_H1": 5.782514485582151e-20,
+  "H6": {
+   "mean_rel_pct": 0.0279,
+   "ci95": [
+    0.0073,
+    0.0544
+   ],
+   "wins": 47,
+   "ties": 245,
+   "losses": 38,
+   "init_P4_minus_P2m": -0.1295,
+   "final_P4_minus_P2m": 0.0691,
+   "irrev_P4_minus_P2m": -0.0605,
+   "P4_vs_P2_unmatched_mean_rel_pct": 0.2375
+  },
+  "D1_gap_EX_by_policy_pp": {
+   "EX": -0.0,
+   "EXmmr": 0.0669,
+   "MYO": 0.2762,
+   "P1": 2.4725,
+   "P2": 0.5714,
+   "P2m": 0.366,
+   "P3": 2.6825,
+   "P4": 0.339,
+   "P5": 0.3793,
+   "P6": 1.972,
+   "PI": -0.3192
+  },
+  "D1_gap_to_EX_by_path_pp": {
+   "none": {
+    "P1": 2.8769,
+    "P2": -0.155,
+    "P2m": -0.7457,
+    "P4": -0.6181,
+    "P5": 0.0527,
+    "P6": 1.6888,
+    "MYO": -0.8599
+   },
+   "gradual": {
+    "P1": 2.4546,
+    "P2": 0.7907,
+    "P2m": 0.7479,
+    "P4": 0.6535,
+    "P5": 0.4959,
+    "P6": 2.4165,
+    "MYO": 0.6512
+   },
+   "early": {
+    "P1": 2.37,
+    "P2": 0.8529,
+    "P2m": 0.6949,
+    "P4": 0.6805,
+    "P5": 0.5092,
+    "P6": 1.4382,
+    "MYO": 0.644
+   },
+   "late": {
+    "P1": 2.5667,
+    "P2": 0.4005,
+    "P2m": 0.052,
+    "P4": 0.1035,
+    "P5": 0.3061,
+    "P6": 1.5926,
+    "MYO": -0.0284
+   },
+   "irregular": {
+    "P1": 2.1539,
+    "P2": 0.6013,
+    "P2m": 0.4689,
+    "P4": 0.3696,
+    "P5": 0.3656,
+    "P6": 2.0387,
+    "MYO": 0.3744
+   },
+   "declining": {
+    "P1": 2.5279,
+    "P2": 0.7946,
+    "P2m": 0.7575,
+    "P4": 0.6515,
+    "P5": 0.4717,
+    "P6": 2.5163,
+    "MYO": 0.6516
+   }
+  },
+  "stress_status_counts": {
+   "withdraw_half": {
+    "OK": 3300
+   },
+   "withdraw_10": {
+    "INFEASIBLE: ": 3300
+   }
+  }
+ },
+ "holm_primary": {
+  "H1": 0.0,
+  "H2": 0.0,
+  "H3": 0.0
+ }
+}

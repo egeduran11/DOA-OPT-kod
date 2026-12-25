@@ -1,0 +1,147 @@
+district,task,kind,method,budget_path,scale,demand,status,budget_abs
+Aksu,Aksu_P2_constant,policy path,P2,none,0.1864,constant,OK,3.7276004827819453;0.0;0.0
+Aksu,Aksu_P2_constant,policy path,P2,gradual,0.1864,constant,OK,3.7276004827819453;1.8638002413909727;1.8638002413909727
+Aksu,Aksu_P2_constant,policy path,P2,early,0.1864,constant,OK,3.7276004827819453;11.182801448345836;0.0
+Aksu,Aksu_P2_constant,policy path,P2,late,0.1864,constant,OK,3.7276004827819453;0.0;11.182801448345836
+Aksu,Aksu_P2_constant,policy path,P2,irregular,0.1864,constant,OK,3.7276004827819453;0.9319001206954863;10.25090132765035
+Aksu,Aksu_P2_constant,policy path,P2,declining,0.1864,constant,OK,3.7276004827819453;1.8638002413909727;0.9319001206954863
+Aksu,Aksu_P2_constant,policy path,P2,withdraw_half (stress),0.1864,constant,OK,3.7276004827819453;-0.16380024139097293;5.591400724172918
+Aksu,Aksu_P2_growth,policy path,P2,none,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;0.0;0.0
+Aksu,Aksu_P2_growth,policy path,P2,gradual,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;1.8638002413909727;1.8638002413909727
+Aksu,Aksu_P2_growth,policy path,P2,early,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;11.182801448345836;0.0
+Aksu,Aksu_P2_growth,policy path,P2,late,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;0.0;11.182801448345836
+Aksu,Aksu_P2_growth,policy path,P2,irregular,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;0.9319001206954863;10.25090132765035
+Aksu,Aksu_P2_growth,policy path,P2,declining,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;1.8638002413909727;0.9319001206954863
+Aksu,Aksu_P2_growth,policy path,P2,withdraw_half (stress),0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;-0.16380024139097293;5.591400724172918
+Aksu,Aksu_P6_constant,policy path,P6,none,0.1864,constant,OK,3.7276004827819453;0.0;0.0
+Aksu,Aksu_P6_constant,policy path,P6,gradual,0.1864,constant,OK,3.7276004827819453;1.8638002413909727;1.8638002413909727
+Aksu,Aksu_P6_constant,policy path,P6,early,0.1864,constant,OK,3.7276004827819453;11.182801448345836;0.0
+Aksu,Aksu_P6_constant,policy path,P6,late,0.1864,constant,OK,3.7276004827819453;0.0;11.182801448345836
+Aksu,Aksu_P6_constant,policy path,P6,irregular,0.1864,constant,OK,3.7276004827819453;0.9319001206954863;10.25090132765035
+Aksu,Aksu_P6_constant,policy path,P6,declining,0.1864,constant,OK,3.7276004827819453;1.8638002413909727;0.9319001206954863
+Aksu,Aksu_P6_constant,policy path,P6,withdraw_half (stress),0.1864,constant,OK,3.7276004827819453;-0.16380024139097293;5.591400724172918
+Aksu,Aksu_P6_growth,policy path,P6,none,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;0.0;0.0
+Aksu,Aksu_P6_growth,policy path,P6,gradual,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;1.8638002413909727;1.8638002413909727
+Aksu,Aksu_P6_growth,policy path,P6,early,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;11.182801448345836;0.0
+Aksu,Aksu_P6_growth,policy path,P6,late,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;0.0;11.182801448345836
+Aksu,Aksu_P6_growth,policy path,P6,irregular,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;0.9319001206954863;10.25090132765035
+Aksu,Aksu_P6_growth,policy path,P6,declining,0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;1.8638002413909727;0.9319001206954863
+Aksu,Aksu_P6_growth,policy path,P6,withdraw_half (stress),0.1864,growth x1.0/1.1/1.2,OK,3.7276004827819453;-0.16380024139097293;5.591400724172918
+Kaş,Kaş_P2,policy path,P2,none,0.1208,constant,OK,2.4155260328001606;0.0;0.0
+Kaş,Kaş_P2,policy path,P2,gradual,0.1208,constant,OK,2.4155260328001606;1.2077630164000803;1.2077630164000803
+Kaş,Kaş_P2,policy path,P2,early,0.1208,constant,OK,2.4155260328001606;7.246578098400482;0.0
+Kaş,Kaş_P2,policy path,P2,late,0.1208,constant,OK,2.4155260328001606;0.0;7.246578098400482
+Kaş,Kaş_P2,policy path,P2,irregular,0.1208,constant,OK,2.4155260328001606;0.6038815082000402;6.642696590200442
+Kaş,Kaş_P2,policy path,P2,declining,0.1208,constant,OK,2.4155260328001606;1.2077630164000803;0.6038815082000402
+Kaş,Kaş_P2,policy path,P2,withdraw_half (stress),0.1208,constant,OK,2.4155260328001606;-0.0327630164000805;3.623289049200241
+Kaş,Kaş_P6,policy path,P6,none,0.1208,constant,OK,2.4155260328001606;0.0;0.0
+Kaş,Kaş_P6,policy path,P6,gradual,0.1208,constant,OK,2.4155260328001606;1.2077630164000803;1.2077630164000803
+Kaş,Kaş_P6,policy path,P6,early,0.1208,constant,OK,2.4155260328001606;7.246578098400482;0.0
+Kaş,Kaş_P6,policy path,P6,late,0.1208,constant,OK,2.4155260328001606;0.0;7.246578098400482
+Kaş,Kaş_P6,policy path,P6,irregular,0.1208,constant,OK,2.4155260328001606;0.6038815082000402;6.642696590200442
+Kaş,Kaş_P6,policy path,P6,declining,0.1208,constant,OK,2.4155260328001606;1.2077630164000803;0.6038815082000402
+Kaş,Kaş_P6,policy path,P6,withdraw_half (stress),0.1208,constant,OK,2.4155260328001606;-0.0327630164000805;3.623289049200241
+Kaş,Kaş_REF,static REF,G1,B=20 units,0.1208,constant,OK,2.4155
+Kaş,Kaş_REF,static REF,G5,B=20 units,0.1208,constant,OK,2.4155
+Kaş,Kaş_REF,static REF,G4,B=20 units,0.1208,constant,OK,2.4155
+Kaş,Kaş_REF,static REF,G1,B=40 units,0.1208,constant,OK,4.8311
+Kaş,Kaş_REF,static REF,G5,B=40 units,0.1208,constant,OK,4.8311
+Kaş,Kaş_REF,static REF,G4,B=40 units,0.1208,constant,OK,4.8311
+Kaş,Kaş_REF,static REF,G1,B=80 units,0.1208,constant,OK,9.6621
+Kaş,Kaş_REF,static REF,G5,B=80 units,0.1208,constant,OK,9.6621
+Kaş,Kaş_REF,static REF,G4,B=80 units,0.1208,constant,OK,9.6621
+Kemer,Kemer_P2,policy path,P2,none,0.1949,constant,OK,3.8978162361754514;0.0;0.0
+Kemer,Kemer_P2,policy path,P2,gradual,0.1949,constant,OK,3.8978162361754514;1.9489081180877257;1.9489081180877257
+Kemer,Kemer_P2,policy path,P2,early,0.1949,constant,OK,3.8978162361754514;11.693448708526354;0.0
+Kemer,Kemer_P2,policy path,P2,late,0.1949,constant,OK,3.8978162361754514;0.0;11.693448708526354
+Kemer,Kemer_P2,policy path,P2,irregular,0.1949,constant,OK,3.8978162361754514;0.9744540590438628;10.718994649482491
+Kemer,Kemer_P2,policy path,P2,declining,0.1949,constant,OK,3.8978162361754514;1.9489081180877257;0.9744540590438628
+Kemer,Kemer_P2,policy path,P2,withdraw_half (stress),0.1949,constant,OK,3.8978162361754514;-0.02390811808772586;5.846724354263177
+Kemer,Kemer_P6,policy path,P6,none,0.1949,constant,OK,3.8978162361754514;0.0;0.0
+Kemer,Kemer_P6,policy path,P6,gradual,0.1949,constant,OK,3.8978162361754514;1.9489081180877257;1.9489081180877257
+Kemer,Kemer_P6,policy path,P6,early,0.1949,constant,OK,3.8978162361754514;11.693448708526354;0.0
+Kemer,Kemer_P6,policy path,P6,late,0.1949,constant,OK,3.8978162361754514;0.0;11.693448708526354
+Kemer,Kemer_P6,policy path,P6,irregular,0.1949,constant,OK,3.8978162361754514;0.9744540590438628;10.718994649482491
+Kemer,Kemer_P6,policy path,P6,declining,0.1949,constant,OK,3.8978162361754514;1.9489081180877257;0.9744540590438628
+Kemer,Kemer_P6,policy path,P6,withdraw_half (stress),0.1949,constant,OK,3.8978162361754514;-0.02390811808772586;5.846724354263177
+Kemer,Kemer_REF,static REF,G1,B=20 units,0.1949,constant,OK,3.8978
+Kemer,Kemer_REF,static REF,G5,B=20 units,0.1949,constant,OK,3.8978
+Kemer,Kemer_REF,static REF,G4,B=20 units,0.1949,constant,OK,3.8978
+Kemer,Kemer_REF,static REF,G1,B=40 units,0.1949,constant,OK,7.7956
+Kemer,Kemer_REF,static REF,G5,B=40 units,0.1949,constant,OK,7.7956
+Kemer,Kemer_REF,static REF,G4,B=40 units,0.1949,constant,OK,7.7956
+Kemer,Kemer_REF,static REF,G1,B=80 units,0.1949,constant,OK,15.5913
+Kemer,Kemer_REF,static REF,G5,B=80 units,0.1949,constant,OK,15.5913
+Kemer,Kemer_REF,static REF,G4,B=80 units,0.1949,constant,OK,15.5913
+Kumluca,Kumluca_P2,policy path,P2,none,0.1393,constant,OK,2.7854366159223627;0.0;0.0
+Kumluca,Kumluca_P2,policy path,P2,gradual,0.1393,constant,OK,2.7854366159223627;1.3927183079611813;1.3927183079611813
+Kumluca,Kumluca_P2,policy path,P2,early,0.1393,constant,OK,2.7854366159223627;8.356309847767088;0.0
+Kumluca,Kumluca_P2,policy path,P2,late,0.1393,constant,OK,2.7854366159223627;0.0;8.356309847767088
+Kumluca,Kumluca_P2,policy path,P2,irregular,0.1393,constant,OK,2.7854366159223627;0.6963591539805907;7.659950693786497
+Kumluca,Kumluca_P2,policy path,P2,declining,0.1393,constant,OK,2.7854366159223627;1.3927183079611813;0.6963591539805907
+Kumluca,Kumluca_P2,policy path,P2,withdraw_half (stress),0.1393,constant,OK,2.7854366159223627;-0.11771830796118143;4.178154923883544
+Kumluca,Kumluca_P6,policy path,P6,none,0.1393,constant,OK,2.7854366159223627;0.0;0.0
+Kumluca,Kumluca_P6,policy path,P6,gradual,0.1393,constant,OK,2.7854366159223627;1.3927183079611813;1.3927183079611813
+Kumluca,Kumluca_P6,policy path,P6,early,0.1393,constant,OK,2.7854366159223627;8.356309847767088;0.0
+Kumluca,Kumluca_P6,policy path,P6,late,0.1393,constant,OK,2.7854366159223627;0.0;8.356309847767088
+Kumluca,Kumluca_P6,policy path,P6,irregular,0.1393,constant,OK,2.7854366159223627;0.6963591539805907;7.659950693786497
+Kumluca,Kumluca_P6,policy path,P6,declining,0.1393,constant,OK,2.7854366159223627;1.3927183079611813;0.6963591539805907
+Kumluca,Kumluca_P6,policy path,P6,withdraw_half (stress),0.1393,constant,OK,2.7854366159223627;-0.11771830796118143;4.178154923883544
+Kumluca,Kumluca_REF,static REF,G1,B=20 units,0.1393,constant,OK,2.7854
+Kumluca,Kumluca_REF,static REF,G5,B=20 units,0.1393,constant,OK,2.7854
+Kumluca,Kumluca_REF,static REF,G4,B=20 units,0.1393,constant,OK,2.7854
+Kumluca,Kumluca_REF,static REF,G1,B=40 units,0.1393,constant,OK,5.5709
+Kumluca,Kumluca_REF,static REF,G5,B=40 units,0.1393,constant,OK,5.5709
+Kumluca,Kumluca_REF,static REF,G4,B=40 units,0.1393,constant,OK,5.5709
+Kumluca,Kumluca_REF,static REF,G1,B=80 units,0.1393,constant,OK,11.1417
+Kumluca,Kumluca_REF,static REF,G5,B=80 units,0.1393,constant,OK,11.1417
+Kumluca,Kumluca_REF,static REF,G4,B=80 units,0.1393,constant,OK,11.1417
+Muratpaşa,Muratpaşa_P2,policy path,P2,none,1.0,constant,OK,20.0;0.0;0.0
+Muratpaşa,Muratpaşa_P2,policy path,P2,gradual,1.0,constant,OK,20.0;10.0;10.0
+Muratpaşa,Muratpaşa_P2,policy path,P2,early,1.0,constant,OK,20.0;60.0;0.0
+Muratpaşa,Muratpaşa_P2,policy path,P2,late,1.0,constant,OK,20.0;0.0;60.0
+Muratpaşa,Muratpaşa_P2,policy path,P2,irregular,1.0,constant,OK,20.0;5.0;55.0
+Muratpaşa,Muratpaşa_P2,policy path,P2,declining,1.0,constant,OK,20.0;10.0;5.0
+Muratpaşa,Muratpaşa_P2,policy path,P2,withdraw_half (stress),1.0,constant,OK,20.0;-0.25;30.0
+Muratpaşa,Muratpaşa_P6,policy path,P6,none,1.0,constant,OK,20.0;0.0;0.0
+Muratpaşa,Muratpaşa_P6,policy path,P6,gradual,1.0,constant,OK,20.0;10.0;10.0
+Muratpaşa,Muratpaşa_P6,policy path,P6,early,1.0,constant,OK,20.0;60.0;0.0
+Muratpaşa,Muratpaşa_P6,policy path,P6,late,1.0,constant,OK,20.0;0.0;60.0
+Muratpaşa,Muratpaşa_P6,policy path,P6,irregular,1.0,constant,OK,20.0;5.0;55.0
+Muratpaşa,Muratpaşa_P6,policy path,P6,declining,1.0,constant,OK,20.0;10.0;5.0
+Muratpaşa,Muratpaşa_P6,policy path,P6,withdraw_half (stress),1.0,constant,OK,20.0;-0.25;30.0
+Muratpaşa,Muratpaşa_REF,static REF,G1,B=20 units,1.0,constant,OK,20.0
+Muratpaşa,Muratpaşa_REF,static REF,G5,B=20 units,1.0,constant,OK,20.0
+Muratpaşa,Muratpaşa_REF,static REF,G4,B=20 units,1.0,constant,OK,20.0
+Muratpaşa,Muratpaşa_REF,static REF,G1,B=40 units,1.0,constant,OK,40.0
+Muratpaşa,Muratpaşa_REF,static REF,G5,B=40 units,1.0,constant,OK,40.0
+Muratpaşa,Muratpaşa_REF,static REF,G4,B=40 units,1.0,constant,OK,40.0
+Muratpaşa,Muratpaşa_REF,static REF,G1,B=80 units,1.0,constant,OK,80.0
+Muratpaşa,Muratpaşa_REF,static REF,G5,B=80 units,1.0,constant,OK,80.0
+Muratpaşa,Muratpaşa_REF,static REF,G4,B=80 units,1.0,constant,OK,80.0
+İbradı,İbradı_P2,policy path,P2,none,0.085,constant,OK,1.6999999999999997;0.0;0.0
+İbradı,İbradı_P2,policy path,P2,gradual,0.085,constant,OK,1.6999999999999997;0.8499999999999999;0.8499999999999999
+İbradı,İbradı_P2,policy path,P2,early,0.085,constant,OK,1.6999999999999997;5.1;0.0
+İbradı,İbradı_P2,policy path,P2,late,0.085,constant,OK,1.6999999999999997;0.0;5.1
+İbradı,İbradı_P2,policy path,P2,irregular,0.085,constant,OK,1.6999999999999997;0.42499999999999993;4.675
+İbradı,İbradı_P2,policy path,P2,declining,0.085,constant,OK,1.6999999999999997;0.8499999999999999;0.42499999999999993
+İbradı,İbradı_P2,policy path,P2,withdraw_half (stress),0.085,constant,OK,1.6999999999999997;-0.0;2.55
+İbradı,İbradı_P6,policy path,P6,none,0.085,constant,OK,1.6999999999999997;0.0;0.0
+İbradı,İbradı_P6,policy path,P6,gradual,0.085,constant,OK,1.6999999999999997;0.8499999999999999;0.8499999999999999
+İbradı,İbradı_P6,policy path,P6,early,0.085,constant,OK,1.6999999999999997;5.1;0.0
+İbradı,İbradı_P6,policy path,P6,late,0.085,constant,OK,1.6999999999999997;0.0;5.1
+İbradı,İbradı_P6,policy path,P6,irregular,0.085,constant,OK,1.6999999999999997;0.42499999999999993;4.675
+İbradı,İbradı_P6,policy path,P6,declining,0.085,constant,OK,1.6999999999999997;0.8499999999999999;0.42499999999999993
+İbradı,İbradı_P6,policy path,P6,withdraw_half (stress),0.085,constant,OK,1.6999999999999997;-0.0;2.55
+İbradı,İbradı_REF,static REF,G1,B=20 units,0.085,constant,OK,1.7
+İbradı,İbradı_REF,static REF,G5,B=20 units,0.085,constant,OK,1.7
+İbradı,İbradı_REF,static REF,G4,B=20 units,0.085,constant,OK,1.7
+İbradı,İbradı_REF,static REF,EXACT,B=20 units,0.085,constant,OK,1.7
+İbradı,İbradı_REF,static REF,G1,B=40 units,0.085,constant,OK,3.4
+İbradı,İbradı_REF,static REF,G5,B=40 units,0.085,constant,OK,3.4
+İbradı,İbradı_REF,static REF,G4,B=40 units,0.085,constant,OK,3.4
+İbradı,İbradı_REF,static REF,EXACT,B=40 units,0.085,constant,OK,3.4
+İbradı,İbradı_REF,static REF,G1,B=80 units,0.085,constant,OK,6.8
+İbradı,İbradı_REF,static REF,G5,B=80 units,0.085,constant,OK,6.8
+İbradı,İbradı_REF,static REF,G4,B=80 units,0.085,constant,OK,6.8
+İbradı,İbradı_REF,static REF,EXACT,B=80 units,0.085,constant,OK,6.8

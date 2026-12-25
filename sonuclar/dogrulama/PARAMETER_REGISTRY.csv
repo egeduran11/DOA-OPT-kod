@@ -1,0 +1,34 @@
+parameter_id,mathematical_symbol,definition,unit,nominal_value,minimum,maximum,distribution,source,source_date,verification_status,affected_experiments,sensitivity_evidence,limitations
+D01,pop_i,resident population per grid cell,persons,"WorldPop R2025A, 500 m (1000 m in V2)",,,data,WorldPop R2025A (modelled; alpha product); projections 2027/2030,2025,"EXTERNAL ESTIMATE (modelled, not census)","V2, E01-E05",E01-E05 use 2025,cell-level error unknown; boundary clipping to district
+D02,tour_im,overnight-guest equivalent population per cell and month,persons,derived layer,,,data,KTB accommodation statistics allocated to OSM accommodation POIs (project derivation),2024-2025,DERIVED (method assumption),"V2, E01-E05",tourism_scale range in scenarios,allocation rule assumed
+D03,alpha,deposit-eligible containers per resident per day (potential demand),containers/person/day,0.5,0.3,0.8,uniform (stratified LHS),none; planning assumption,,HYPOTHETICAL,"V2, E01-E05",scenario range 0.3-0.8 in all SAA/evaluation banks; E03 low-demand shift,"no Turkish per-capita deposit-container statistic found; press ""200 ambalaj/kişi/gün"" is a return LIMIT, not usage"
+D04,beta_rel,tourist daily containers relative to a resident,ratio,1.2,0.9,2.0,uniform,none,,HYPOTHETICAL,"V2, E01-E05",scenario range,
+D05,s_tour,tourism layer multiplier,ratio,1.0,0.7,1.3,uniform,none,,HYPOTHETICAL,"V2, E01-E05",scenario range,
+B01,model,behavioural model family,category,mnl,mnl,decay,alternating in SAA,Huff/MNL family (Huff 1964; Benati & Hansen 2002); distance decay,,STRUCTURAL ASSUMPTION,"V2, E01-E05",E03-E05 mixed training; E04 unseen ca_mnl and logistic banks,no calibration to Turkish return behaviour
+B02,beta,travel-time deterrence,1/min,0.08,0.03,0.2,uniform,"none (no calibrated deposit-return coefficient found, research/V2_LITERATURE.md)",,HYPOTHETICAL,"V2, E01-E05",scenario range; E03 high-beta shift,
+B03,v0,utility of not returning (MNL),utility,0.0,-1.0,1.0,uniform,none,,HYPOTHETICAL,"V2, E01-E05",scenario range,
+B04,"a_auto, a_manual",type constants (manual = a_auto - type_gap),utility,"1.0, 0.6",type_gap 0,type_gap 0.8,uniform on type_gap,none,,HYPOTHETICAL,"V2, E01-E05",scenario range,
+B05,theta,size elasticity (Huff-type attractiveness of n_j machines),-,0.3,0.0,0.6,uniform,Huff-type form; value none,,HYPOTHETICAL,"V2, E01-E05",scenario range,
+B06,p_max,decay model return probability at zero travel time,probability,0.85,0.7,0.95,uniform,none,,HYPOTHETICAL,"V2, E01-E05",scenario range,
+B07,r,share of capacity-rejected demand that re-chooses,share,0.5,0.2,0.8,uniform,none,,HYPOTHETICAL,"V2, E01-E05","scenario range; full_redistribution (r=1) and ca_mnl sensitivity (E01, E04)",lost share depends on it
+B08,rounds,redistribution rounds,count,3,,,fixed,modelling choice,,ASSUMED,"V2, E01-E05",full_redistribution uses 50,
+B09,walk_kmh,walking speed,km/h,4.8,,,fixed,planning convention,,ASSUMED (standard planning value),"V2, E01-E05",,
+B10,"vehicle_kmh, overhead",mixed-mode travel: car speed and access overhead,"km/h, min","25.0, 5.0",,,fixed,assumption,,ASSUMED,"V2, E01-E05",,
+B11,max_km,network distance cut-off,km,10.0,,,fixed,modelling choice,,ASSUMED,"V2, E01-E05",,pairs beyond 10 km unreachable
+B12,"tau, h",logistic acceptance threshold and width (unseen evaluation model only),min,"tau~U(5,20), h~U(1,5)",5,20,uniform,E04 preregistration,2026-12-05,HYPOTHETICAL (evaluation only),"E04, E05",,never used in training
+F01,cap_A,"effective daily capacity, automated machine = min(throughput, storage) x availability",containers/day,2375.0,,,fixed,"throughput 3000.0, storage 2500.0, availability 0.95: assumptions; manufacturer speed claims 45-120/min (V2_1_MACHINE_CAPACITY.md) not specific to Turkish-registered models",2026-12-03,ASSUMED (informed by manufacturer claims; unverified),"V2, E01-E05",E01 capacity x0.5/x2 (and x4/x8 exploratory),decisive for kappa; TOMRA B7 (registered in TR) has no published spec
+F02,cap_M,"effective daily capacity, manual return point",containers/day,1700.0,,,fixed,"throughput 2000.0, storage 2500.0, availability 0.85: assumptions",,HYPOTHETICAL,"V2, E01-E05",E01 capacity factor,no manual-point throughput data
+F03,s_M,"site charge, manual-only site",abstract units,0.2,,,fixed,abstract scenario value,,HYPOTHETICAL,"V2, E01-E05","E04/E05 synthetic f/c in {0,0.1,0.3,0.6,1.0}",not convertible to TRY without documentation
+F04,s_A,"site charge, site holding >= 1 automated machine (= s_M + 0.3 surcharge)",abstract units,0.5,,,fixed,abstract,,HYPOTHETICAL,"V2, E01-E05",as F03,
+F05,c_A,new automated machine = capex + 1 year opex,abstract units,1.15 (= 1.0 + 0.15),,,fixed,abstract,,HYPOTHETICAL,"V2, E01-E05",,budget mixes capex and 1-yr opex: not a lifecycle cost
+F06,c_M,new manual point = capex + 1 year opex,abstract units,0.6499999999999999 (= 0.3 + 0.35),,,fixed,abstract,,HYPOTHETICAL,"V2, E01-E05",,
+F07,"C(new auto site, 1 machine)",derived: s_A + c_A,abstract units,1.65,,,derived,F04+F05,,DERIVED,"V2, E01-E05",,
+F08,"C(new manual site, 1 point)",derived: s_M + c_M,abstract units,0.85,,,derived,F03+F06,,DERIVED,"V2, E01-E05",,
+F09,conv,manual -> automated conversion at an incumbent site,abstract units,0.6,,,fixed,abstract,,HYPOTHETICAL,V2 (not active in E01-E05: empty incumbent),,
+F10,M_j,"slot limit per site class (shopping_centre 4, supermarket 2, grocery 1, ...)",machines,class table,,,by class,project assumption (CANDIDATE_CATEGORIES); OSM has no slot information,,HYPOTHETICAL,"V2, E01-E05",C0/C1/C2 configurations (E03-E05),4 of 16 four-slot sites are OSM misclassifications
+F11,eligibility,auto/manual eligibility per site,boolean,C2: 331/483 auto-eligible (Muratpasa),,,by class,project rule by OSM class,,ASSUMED,"V2, E01-E05",,"unverified physical feasibility (power, space, consent)"
+P01,B,budget levels,abstract units,20 / 40 / 80 (Muratpasa); demand-normalised elsewhere,,,design,experimental design,,EXPERIMENTAL CONDITION,"V2, E01-E05","B-curves in E01, E04, E05",not a real budget
+P02,paths,E05 budget paths (cumulative new money),abstract units,"20+0+0, 20+10+10, 20+60+0, 20+0+60, 20+5+55; demo 20+20",,,design,E05 preregistration,2026-12-05,EXPERIMENTAL CONDITION,E05,dev paths tiny/big/drip,not funding forecasts
+P03,Omega_train,training scenarios,count,"sample_scenarios(31001,16)[:n], n=4 or 8",,,LHS draw,E03/E04 preregistration,,DESIGN,E03-E05,E03 n=4/8/16 study,
+P04,w_m / days_m,month weights,days,2025 calendar (sum 365),,,fixed,calendar,,OBSERVED,"V2, E01-E05",,
+X01,165-185,monthly utilisation target mentioned by the researcher,UNDEFINED,EXCLUDED,,,,researcher note 2026-12-03,2026-12-03,UNDEFINED - excluded from the frozen formulation,none,,unit and meaning pending clarification by the researcher
