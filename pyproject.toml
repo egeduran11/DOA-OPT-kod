@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "doa-opt"
+version = "2.0.0"
+requires-python = ">=3.10"
+# V0 (core.py, run.py) uses only the standard library.
+# V1 and the corrected V0 benchmarks need NumPy and SciPy (HiGHS MILP/LP via scipy.optimize, max-flow via
+# scipy.sparse.csgraph). Versions used for the recorded experiments: numpy 2.3.4, scipy 1.16.0, matplotlib 3.10.7.
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7"]
+# V2 Antalya simulator (installed in .venv by scripts/v2.sh setup)
+v2 = ["pandas>=2.2", "pyarrow", "geopandas>=1.0", "pyogrio", "shapely>=2", "pyproj", "rasterio", "osmnx>=2", "osmium",
+      "fastapi", "uvicorn[standard]", "openpyxl", "requests", "httpx", "matplotlib>=3.7"]
+[tool.setuptools.packages.find]
+where = ["src"]
